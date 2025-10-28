@@ -1,5 +1,5 @@
+// BELUM BERHASIL MASIH CARI SYSTEM
 const prompt = require("prompt-sync")({ sigint: true });
-
 const isi1 = prompt("Masukan Data 1 dengan format (dd/mm/yy) : ");
 const isi2 = prompt("Masukan Data 2 dengan format (dd/mm/yy) : ");
 

@@ -1,3 +1,4 @@
+// MENCARI TANGGAL DAN TAHUN DARI WAKTU
 const prompt = require("prompt-sync")({ sigint: true });
 let waktu = Number(prompt("Input Waktu Detik: "));
 let jam = parseInt (waktu / 3600);

@@ -1,5 +1,5 @@
+// MENCARI TANGGAL DAN TAHUN DARI HARI
 const prompt = require("prompt-sync")({ sigint: true });
-
 let hariTotal = Number(prompt("Input Jumlah Hari: "));
 
 let tahun = parseInt(hariTotal / 365);

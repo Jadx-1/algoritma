@@ -1,3 +1,4 @@
+// PERBANDINGAN UANG
 const prompt = require ("prompt-sync")({sigint: true});
 let rp = parseInt(prompt("Berapa Uang Yang Kamu Punya? : "))
 let uang =""

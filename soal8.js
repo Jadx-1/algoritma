@@ -1,3 +1,4 @@
+//KONVEersi JARAK
 const prompt = require ("prompt-sync")({sigint:true})
 let jarak = Number(prompt("Input Jarak dalam cm: "));
 km       = parseInt(jarak/100000)

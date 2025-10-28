@@ -1,5 +1,5 @@
+// PERTUKARAN NILAI
 const prompt = require ("prompt-sync")({sigint: true});
-
 let X, y, z
 x1 = 1
 y1 = 2
