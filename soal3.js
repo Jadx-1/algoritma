@@ -1,4 +1,4 @@
-// MENCARI TANGGAL DAN TAHUN DARI HARI
+//Konversi Lama Proyek
 const prompt = require("prompt-sync")({ sigint: true });
 let hariTotal = Number(prompt("Input Jumlah Hari: "));
 
